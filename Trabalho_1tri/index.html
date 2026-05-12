@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-br">
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Heartstopper</title>
+</head>
+
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg shadow-lg fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"></a>
+        <div class="collapse navbar-collapse d-flex justify-content-center" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link" href="#personagens">Personagens</a>
+            <a class="nav-link" href="#galeria">Galeria</a>
+            <a class="nav-link" href="#livros">Livros</a>
+            <a class="nav-link" href="#playlist">Playlist</a>
+          </div>
+        </div>
+        <div class="d-flex gap-3">
+
+
+          <button class="btn btn-dark" onclick="alterarFonte(2)">A+</button>
+
+
+          <button class="btn btn-dark" onclick="alterarFonte(-2)">A-</button>
+
+
+          <button class="btn btn-outline-dark" onclick="trocarTema()">Alternar Tema</button>
+        </div>
+    </nav>
+  </header>
+  <main>
+    <section id="fundo" class="d-flex align-items-center justify-content-center text-center">
+      <div class="conteudo-banner">
+        <h1 class="display-3 fw-bold text-white">Heartstopper</h1>
+      </div>
+    </section>
+    <section id="personagens" class="fundo align-items-center">
+      <div class="titulo text-center">
+        <h1>PERSONAGENS</h1>
+      </div>
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-7 texto-personagem" id="texto">
+          <h3>Nick Nelson</h3>
+          <p>
+            Nick Nelson representa a jornada da autodescoberta e a coragem de
+            ser autêntico. Inicialmente conhecido como o popular jogador de
+            rugby, Nick vê seu mundo se expandir ao confrontar sua
+            bissexualidade e desconstruir rótulos, provando que a gentileza e
+            o apoio mútuo são fundamentais para o amadurecimento pessoal.
+          </p>
+        </div>
+
+
+        <div class="col-md-5">
+          <img src="img/nick.jpg" class="tam-img rounded shadow-lg" />
+        </div>
+      </div>
+
+
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-5">
+          <img src="img/charlie.jpg" class="tam-img rounded shadow-lg" />
+        </div>
+
+
+        <div class="col-md-7 texto-personagem">
+          <h3>Charlie Spring</h3>
+          <p>
+            Charlie Spring personifica a resiliência e a vulnerabilidade
+            transformadas em força. Após enfrentar períodos difíceis de
+            bullying, Charlie encontra na música e no esporte um caminho para
+            reconstruir sua autoestima, mostrando que a sensibilidade é uma
+            virtude poderosa quando acompanhada de relacionamentos saudáveis e
+            do cuidado com a saúde mental.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-7 texto-personagem">
+          <h3>Tao Xu</h3>
+          <p>
+            Tao Xu é o pilar da lealdade e o defensor feroz de seus círculos
+            de amizade. Com uma personalidade forte e uma paixão declarada
+            pelo cinema, ele lida com o medo da mudança e da solidão,
+            aprendendo ao longo do tempo que proteger quem se ama também
+            envolve permitir que as pessoas sigam seus próprios caminhos e
+            novas conexões.
+          </p>
+        </div>
+
+
+        <div class="col-md-5">
+          <img src="img/tao.jpg" class="tam-img rounded shadow-lg" />
+        </div>
+      </div>
+
+
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-5">
+          <img src="img/elle.webp" class="tam-img rounded shadow-lg" />
+        </div>
+
+
+        <div class="col-md-7 texto-personagem">
+          <h3>Elle Argent</h3>
+          <p>
+            Elle Argent simboliza a elegância da transição e a busca pelo
+            pertencimento em novos espaços. Após mudar de escola
+            texto-personagempara viver sua identidade com liberdade, Elle
+            utiliza sua visão artística e sensibilidade para navegar pelas
+            complexidades das novas amizades e dos sentimentos românticos,
+            destacando-se como uma figura de serenidade e força.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-7 texto-personagem">
+          <h3>Isaac Henderson</h3>
+          <p>
+            Isaac Henderson representa a calmaria e a sabedoria silenciosa
+            dentro do grupo de amigos, quase sempre acompanhado por um livro
+            que reflete sua natureza observadora. Ele personifica a
+            importância de ouvir e estar presente, oferecendo uma perspectiva
+            única sobre o mundo ao seu redor enquanto explora sua própria
+            identidade no espectro assexual e arromântico, mostrando que o
+            autoconhecimento e a plenitude não dependem necessariamente de um
+            interesse romântico.
+          </p>
+        </div>
+
+
+        <div class="col-md-5">
+          <img src="img/issac.webp" class="tam-img rounded shadow-lg" />
+        </div>
+      </div>
+
+
+      <div class="row w-75 py-5 m-auto personagem">
+        <div class="col-md-5">
+          <img src="img/nellie.jpg" class="tam-img rounded shadow-lg" />
+        </div>
+
+
+        <div class="col-md-7 texto-personagem">
+          <h3>Nellie</h3>
+          <p>
+            Nellie é o símbolo máximo de conforto e acolhimento incondicional
+            dentro da narrativa. A fiel Border Collie de Nick Nelson não
+            apenas oferece suporte emocional nos momentos de dúvida, mas
+            também serve como o elo de ternura que une os personagens,
+            representando a paz e a segurança encontradas nos pequenos gestos
+            do cotidiano.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="galeria" class="container-fluid text-center">
+      <div class="titulo">
+        <h1>GALERIA</h1>
+      </div>
+      <div class="moldura-carrossel">
+        <img id="foto-carrossel" src="img/carrosel_1.jpg">
+
+        <div class="indicadores" id="indicadores">
+          <div class="barrinha ativa"></div>
+          <div class="barrinha"></div>
+          <div class="barrinha"></div>
+          <div class="barrinha"></div>
+          <div class="barrinha"></div>
+        </div>
+
+
+        <div class="controles mt-3">
+          <button class="btn btn-dark" onclick="anterior()">Anterior</button>
+          <button class="btn btn-dark" onclick="proximo()">Próximo</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="livros" class="container-fluid text-center">
+      <div class="titulo">
+        <h1>LIVROS</h1>
+      </div>
+      <div class="row row-livros justify-content-center g-4">
+        <!-- Livro 1 -->
+        <div class="col-md-2">
+          <div class="cartao-livro text-center">
+            <img src="img/volume_1.jpg" class="img-livro">
+            <h5 class="mt-2">Volume 1</h5>
+          </div>
+        </div>
+        <!-- Livro 2 -->
+        <div class="col-md-2">
+          <div class="cartao-livro text-center">
+            <img src="img/volume_2.jpg" class="img-livro">
+            <h5 class="mt-2">Volume 2</h5>
+          </div>
+        </div>
+        <!-- Livro 3 -->
+        <div class="col-md-2">
+          <div class="cartao-livro text-center">
+            <img src="img/volume_3.jpg" class="img-livro">
+            <h5 class="mt-2">Volume 3</h5>
+          </div>
+        </div>
+        <!-- Livro 4 -->
+        <div class="col-md-2">
+          <div class="cartao-livro text-center">
+            <img src="img/volume_4.jpg" class="img-livro">
+            <h5 class="mt-2">Volume 4</h5>
+          </div>
+        </div>
+        <!-- Livro 5 -->
+        <div class="col-md-2">
+          <div class="cartao-livro text-center">
+            <img src="img/volume_5.jpg" class="img-livro">
+            <h5 class="mt-2">Volume 5</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="playlist" class="container-fluid text-center">
+      <div class="titulo">
+        <h1>PLAYLIST</h1>
+      </div>
+      <div class="row w-75 py-5 m-auto align-items-center g-4 musicas">
+        <!-- MUSICA 1 -->
+        <div class="col-md-3">
+          <div class="retangulo musica-playlist d-flex align-items-center">
+            <a href="https://music.youtube.com/watch?v=WKZO-CWeOVA&si=vfWRwSrYSNJgKeaL" target="_blank">
+              <img src="img/billie.jpg" class="img-playlist">
+            </a>
+            <div class="ms-3">
+              <h5>Birds of a Feather - <b>Billie Eilish</b></h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="retangulo musica-playlist d-flex align-items-center">
+            <a href="https://music.youtube.com/watch?v=BKMe7AS7MK0&si=j6ysdmz5c8fUViVh" target="_blank">
+              <img src="img/conan.jpg" class="img-playlist">
+            </a>
+            <div class="ms-3">
+              <h5>People Watching - <b>Conan Gray</b></h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">      
+          <div class="retangulo musica-playlist d-flex align-items-center">
+            <a href="https://music.youtube.com/watch?v=XCOPQ02pY2o&si=3su4J4RDozizKT2q" target="_blank">
+              <img src="img/girl.jpg" class="img-playlist">
+            </a>
+            <div class="ms-3">
+              <h5>I wanna be your girlfriend- <b>girl in red</b></h5>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="retangulo musica-playlist d-flex align-items-center">
+            <a href="https://music.youtube.com/watch?v=llshN1pcGoY&si=RV-Cf7ORTIauarxS" target="_blank">
+            <img src="img/taylor.jpg" class="img-playlist">
+            </a>
+            <div class="ms-9">
+              <h5>Seven - <b>Taylor Swift</b></h5>
+            </div>
+          </div>
+        </div>
+  </main>
+  <script src="script/script.js"></script>
+</body>
+<footer class="rodape mt-5">
+  <div class="container text-center">
+    <p>© 2026 - Débora & Klossoski
+    <p>
+  </div>
+</footer>
+</html>
